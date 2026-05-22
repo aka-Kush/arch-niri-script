@@ -1,0 +1,17 @@
+[Unit]
+Description=Fix fan control permissions
+After=multi-user.target
+
+[Service]
+Type=oneshot
+ExecStart=/bin/bash -c '\
+for i in {1..10}; do \
+  for f in /sys/devices/platform/hp-wmi/hwmon/hwmon*/pwm1_enable; do \
+    [ -e "$f" ] && chgrp fancontrol "$f" && chmod 664 "$f" && exit 0; \
+  done; \
+  sleep 1; \
+done; \
+echo "pwm1_enable not found" >&2; exit 1'
+
+[Install]
+WantedBy=multi-user.target

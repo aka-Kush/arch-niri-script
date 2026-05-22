@@ -1,0 +1,7 @@
+ly@tty2.service
+bluetooth.service
+power-profiles-daemon.service
+fancontrol-permissions.service
+libvirtd.socket
+virtlogd.socket
+virtlockd.socket

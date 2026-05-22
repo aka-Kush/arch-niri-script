@@ -1,0 +1,5 @@
+io.ente.auth
+com.spotify.Client
+com.protonvpn.www
+io.github.Faugus.faugus-launcher
+io.github.kolunmi.Bazaar

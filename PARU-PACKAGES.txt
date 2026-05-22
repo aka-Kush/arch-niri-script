@@ -1,0 +1,6 @@
+brave-origin-nightly-bin
+noctalia-shell
+vesktop-bin
+razergenie
+plymouth-theme-arch-logo
+localsend-bin
