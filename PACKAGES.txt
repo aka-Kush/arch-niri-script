@@ -24,6 +24,7 @@ xdg-utils
 xdg-user-dirs
 xdg-user-dirs-gtk
 neovim
+lazygit
 obsidian
 ttf-jetbrains-mono-nerd
 ttf-firacode-nerd
